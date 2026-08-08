@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-07-01T16:57:49.079966",
+  "n_bootstrap": 500,
+  "seed": 42,
+  "rows": [
+    {
+      "dataset": "rel-avito",
+      "task": "user-clicks",
+      "kind": "node",
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "n_test": 47996,
+      "n_bootstrap": 500,
+      "glove_metric": 0.685169407917313,
+      "zero_metric": 0.6627003749559617,
+      "delta": 0.022469032961351276,
+      "ci_low": 0.011653934900007329,
+      "ci_high": 0.033961017780575295,
+      "p_value": 0.0,
+      "ci_excludes_zero": true
+    },
+    {
+      "dataset": "rel-avito",
+      "task": "user-visits",
+      "kind": "node",
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "n_test": 36129,
+      "n_bootstrap": 500,
+      "glove_metric": 0.6619112344531578,
+      "zero_metric": 0.6385942218923946,
+      "delta": 0.02331701256076324,
+      "ci_low": 0.01843752789488395,
+      "ci_high": 0.028506427974160038,
+      "p_value": 0.0,
+      "ci_excludes_zero": true
+    },
+    {
+      "dataset": "rel-avito",
+      "task": "ad-ctr",
+      "kind": "node",
+      "tune_metric": "mae",
+      "higher_is_better": false,
+      "n_test": 1816,
+      "n_bootstrap": 500,
+      "glove_metric": 0.037362651737666897,
+      "zero_metric": 0.03789381825038871,
+      "delta": 0.000531166512721816,
+      "ci_low": 2.7982593258767864e-06,
+      "ci_high": 0.0011249654903375905,
+      "p_value": 0.048,
+      "ci_excludes_zero": true
+    },
+    {
+      "dataset": "rel-avito",
+      "task": "user-ad-visit",
+      "kind": "link_idgnn",
+      "tune_metric": "link_prediction_map",
+      "higher_is_better": true,
+      "n_test": 36129,
+      "n_bootstrap": 500,
+      "glove_metric": 0.03942643755191519,
+      "zero_metric": 0.03944609388271043,
+      "delta": -1.9656330795238264e-05,
+      "ci_low": -0.0002021360801243672,
+      "ci_high": 0.00018463074543713335,
+      "p_value": 0.888,
+      "ci_excludes_zero": false
+    }
+  ]
+}

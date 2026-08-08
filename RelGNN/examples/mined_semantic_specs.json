@@ -1,0 +1,372 @@
+{
+  "rel-amazon/item-churn": {
+    "dataset": "rel-amazon",
+    "task": "item-churn",
+    "source_table": "review",
+    "text_cols": [
+      "review_text",
+      "summary"
+    ],
+    "entity_table": "product",
+    "group_col": "product_id",
+    "concepts": [
+      [
+        "sustained_interest",
+        "next book|series|sequel|re-?read"
+      ],
+      [
+        "niche_oneoff",
+        "\\bkids\\b|children|year old|picture book|textbook|reference"
+      ],
+      [
+        "evergreen_praise",
+        "classic|timeless|still relevant|years later"
+      ],
+      [
+        "community_pull",
+        "book club|discussion|recommended to|everyone should"
+      ],
+      [
+        "mined_urgency",
+        "urgent|asap|quick|fast|soon"
+      ],
+      [
+        "mined_thanks",
+        "thank|thanks"
+      ],
+      [
+        "mined_question_mark",
+        "\\?"
+      ],
+      [
+        "mined_superlative",
+        "best|worst|always|never"
+      ]
+    ],
+    "description": "[mined] Product gets no future reviews \u2192 niche/one-off vs sustained buzz. (8 concepts from corr mining)",
+    "join_via": null
+  },
+  "rel-amazon/item-ltv": {
+    "dataset": "rel-amazon",
+    "task": "item-ltv",
+    "source_table": "review",
+    "text_cols": [
+      "review_text",
+      "summary"
+    ],
+    "entity_table": "product",
+    "group_col": "product_id",
+    "concepts": [
+      [
+        "series_momentum",
+        "next book|can'?t wait|rest of the series|sequel|book\\s*\\d"
+      ],
+      [
+        "page_turner",
+        "couldn'?t put|one sitting|page turner|devoured|stay(?:ed)? up all night"
+      ],
+      [
+        "children_oneoff",
+        "\\bkids\\b|children|illustrations|year old|picture book"
+      ],
+      [
+        "mined_good_read",
+        "good\\ read"
+      ],
+      [
+        "mined_story_line",
+        "story\\ line"
+      ],
+      [
+        "mined_amazing",
+        "amazing"
+      ],
+      [
+        "mined_great_read",
+        "great\\ read"
+      ],
+      [
+        "mined_twists",
+        "twists"
+      ]
+    ],
+    "description": "[mined] Product revenue window \u2192 demand vs one-off/reference. (8 concepts from corr mining)",
+    "join_via": null
+  },
+  "rel-amazon/user-churn": {
+    "dataset": "rel-amazon",
+    "task": "user-churn",
+    "source_table": "review",
+    "text_cols": [
+      "review_text",
+      "summary"
+    ],
+    "entity_table": "customer",
+    "group_col": "customer_id",
+    "concepts": [
+      [
+        "series_hook",
+        "next book|can'?t wait|rest of the series|sequel"
+      ],
+      [
+        "disengagement",
+        "disappoint|waste|return|refund|terrible|won'?t buy again|last book by"
+      ],
+      [
+        "gift_oneoff",
+        "gift for|birthday gift|present for|bought for my"
+      ],
+      [
+        "short_complaint",
+        "too short|not worth|boring|couldn'?t finish|gave up"
+      ],
+      [
+        "loyalty_signal",
+        "love this author|every book by|always buy|fan of|collection"
+      ],
+      [
+        "mined_urgency",
+        "urgent|asap|quick|fast|soon"
+      ],
+      [
+        "mined_superlative",
+        "best|worst|always|never"
+      ],
+      [
+        "mined_question_mark",
+        "\\?"
+      ]
+    ],
+    "description": "[mined] Customer stops reviewing \u2192 past negative/one-off language, less loyalty. (8 concepts from corr mining)",
+    "join_via": null
+  },
+  "rel-amazon/user-ltv": {
+    "dataset": "rel-amazon",
+    "task": "user-ltv",
+    "source_table": "review",
+    "text_cols": [
+      "review_text",
+      "summary"
+    ],
+    "entity_table": "customer",
+    "group_col": "customer_id",
+    "concepts": [
+      [
+        "low_spend_tone",
+        "free|library|borrowed|returned|refund"
+      ],
+      [
+        "series_spend",
+        "next book|rest of the series|other books by|book \\d"
+      ],
+      [
+        "mined_finds",
+        "finds"
+      ],
+      [
+        "mined_brother",
+        "brother"
+      ],
+      [
+        "mined_town",
+        "town"
+      ],
+      [
+        "mined_sister",
+        "sister"
+      ],
+      [
+        "mined_dead",
+        "dead"
+      ],
+      [
+        "mined_feelings",
+        "feelings"
+      ]
+    ],
+    "description": "[mined] Customer LTV \u2192 premium tolerance, series/franchise, gift spend. (8 concepts from corr mining)",
+    "join_via": null
+  },
+  "rel-avito/ad-ctr": {
+    "dataset": "rel-avito",
+    "task": "ad-ctr",
+    "source_table": "AdsInfo",
+    "text_cols": [
+      "Title"
+    ],
+    "entity_table": "AdsInfo",
+    "group_col": "AdID",
+    "concepts": [
+      [
+        "condition",
+        "new|used|\u0431/\u0443|excellent|mint|like new"
+      ],
+      [
+        "vehicle",
+        "car|auto|km|mile|year|model|\u0434\u0432\u0438\u0433"
+      ],
+      [
+        "mined_numbers",
+        "\\b\\d{2,}\\b"
+      ],
+      [
+        "mined_term",
+        "\u043c\u043e\u0431\u0438\u043b\u044c\u043d\u044b\u0439"
+      ]
+    ],
+    "description": "[mined] Ad clicks from title cues. (4 concepts from corr mining)",
+    "join_via": null
+  },
+  "rel-hm/item-sales": {
+    "dataset": "rel-hm",
+    "task": "item-sales",
+    "source_table": "article",
+    "text_cols": [
+      "prod_name",
+      "detail_desc",
+      "product_type_name",
+      "product_group_name",
+      "department_name"
+    ],
+    "entity_table": "article",
+    "group_col": "article_id",
+    "concepts": [
+      [
+        "kids_line",
+        "kids|child|baby|junior"
+      ],
+      [
+        "mined_high_waist",
+        "high\\ waist"
+      ],
+      [
+        "mined_high",
+        "high"
+      ],
+      [
+        "mined_body_trouser",
+        "body\\ trouser"
+      ],
+      [
+        "mined_bikini",
+        "bikini"
+      ],
+      [
+        "mined_bust",
+        "bust"
+      ],
+      [
+        "mined_padded_cups",
+        "padded\\ cups"
+      ],
+      [
+        "mined_regular_waist",
+        "regular\\ waist"
+      ]
+    ],
+    "description": "[mined] Article sales \u2192 occasion/segment from catalog text. (8 concepts from corr mining)",
+    "join_via": null
+  },
+  "rel-hm/user-churn": {
+    "dataset": "rel-hm",
+    "task": "user-churn",
+    "source_table": "article",
+    "text_cols": [
+      "prod_name",
+      "detail_desc",
+      "product_group_name"
+    ],
+    "entity_table": "customer",
+    "group_col": "customer_id",
+    "concepts": [
+      [
+        "premium",
+        "premium|luxury|cashmere|silk"
+      ],
+      [
+        "mined_urgency",
+        "urgent|asap|quick|fast|soon"
+      ],
+      [
+        "mined_negation",
+        "not |never |no "
+      ],
+      [
+        "mined_numbers",
+        "\\b\\d{2,}\\b"
+      ],
+      [
+        "mined_wired",
+        "wired"
+      ],
+      [
+        "mined_good_support",
+        "good\\ support"
+      ],
+      [
+        "mined_tank",
+        "tank"
+      ],
+      [
+        "mined_cropped",
+        "cropped"
+      ]
+    ],
+    "description": "[mined] Customer churn \u2014 aggregated from purchased article descriptions (via transactions). (8 concepts from corr mining)",
+    "join_via": [
+      "transactions",
+      "article_id",
+      "article_id",
+      "customer_id"
+    ]
+  },
+  "rel-trial/study-outcome": {
+    "dataset": "rel-trial",
+    "task": "study-outcome",
+    "source_table": "studies",
+    "text_cols": [
+      "brief_title",
+      "official_title",
+      "brief_summaries",
+      "detailed_descriptions"
+    ],
+    "entity_table": "studies",
+    "group_col": "nct_id",
+    "concepts": [
+      [
+        "placebo_control",
+        "placebo|randomized|double.?blind"
+      ],
+      [
+        "phase_3",
+        "phase iii|phase 3|pivotal"
+      ],
+      [
+        "serious_condition",
+        "cancer|oncology|cardiovascular|diabetes|hiv"
+      ],
+      [
+        "biomarker",
+        "biomarker|gene|mutation|expression"
+      ],
+      [
+        "rare_disease",
+        "rare|orphan|genetic|syndrome"
+      ],
+      [
+        "mined_diabetes",
+        "diabetes"
+      ],
+      [
+        "mined_diabetes_mellitus",
+        "diabetes\\ mellitus"
+      ],
+      [
+        "mined_mellitus",
+        "mellitus"
+      ]
+    ],
+    "description": "[mined] Trial success from study text. (8 concepts from corr mining)",
+    "join_via": null
+  }
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "dataset": "rel-amazon",
+    "task": "user-ltv",
+    "split": "train",
+    "n_entities": 80000,
+    "target_col": "ltv",
+    "task_type": "REGRESSION",
+    "higher_is_better": true,
+    "description": "Customer LTV \u2192 premium tolerance, series/franchise, gift spend.",
+    "concepts": [
+      {
+        "concept": "low_spend_tone",
+        "feature": "prod_sem_low_spend_tone_hit_mean",
+        "pattern": "free|library|borrowed|returned|refund",
+        "hit_rate": 0.27265,
+        "pearson": 0.05498149704185519,
+        "spearman": 0.17177113676055858,
+        "abs_pearson": 0.05498149704185519,
+        "keep": true
+      },
+      {
+        "concept": "series_spend",
+        "feature": "prod_sem_series_spend_hit_mean",
+        "pattern": "next book|rest of the series|other books by|book \\d",
+        "hit_rate": 0.261325,
+        "pearson": 0.044324813052843394,
+        "spearman": 0.22203506234729845,
+        "abs_pearson": 0.044324813052843394,
+        "keep": true
+      },
+      {
+        "concept": "gift_buying",
+        "feature": "prod_sem_gift_buying_hit_mean",
+        "pattern": "gift for|birthday gift|bought for|present for",
+        "hit_rate": 0.0676375,
+        "pearson": -0.01108749494004915,
+        "spearman": 0.11731361250155241,
+        "abs_pearson": 0.01108749494004915,
+        "keep": true
+      },
+      {
+        "concept": "high_engagement",
+        "feature": "prod_sem_high_engagement_hit_mean",
+        "pattern": "couldn'?t put|page turner|must read|highly recommend",
+        "hit_rate": 0.4320375,
+        "pearson": 0.010260211135099374,
+        "spearman": 0.13511995337539062,
+        "abs_pearson": 0.010260211135099374,
+        "keep": true
+      },
+      {
+        "concept": "bargain_hunter",
+        "feature": "prod_sem_bargain_hunter_hit_mean",
+        "pattern": "great price|on sale|good value|bargain|cheap",
+        "hit_rate": 0.0762,
+        "pearson": 0.007646714178980581,
+        "spearman": 0.16845147254570667,
+        "abs_pearson": 0.007646714178980581,
+        "keep": false
+      },
+      {
+        "concept": "premium_ok",
+        "feature": "prod_sem_premium_ok_hit_mean",
+        "pattern": "worth every penny|glad i paid|expensive but worth|worth the price",
+        "hit_rate": 0.0334625,
+        "pearson": -0.0049568959062469544,
+        "spearman": 0.10056326236993703,
+        "abs_pearson": 0.0049568959062469544,
+        "keep": false
+      }
+    ],
+    "recommended_keep": [
+      "low_spend_tone",
+      "series_spend",
+      "gift_buying",
+      "high_engagement"
+    ],
+    "discovered": []
+  }
+]

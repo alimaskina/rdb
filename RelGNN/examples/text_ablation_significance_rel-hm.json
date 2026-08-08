@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-07-01T16:53:44.638163",
+  "n_bootstrap": 500,
+  "seed": 42,
+  "rows": [
+    {
+      "dataset": "rel-hm",
+      "task": "user-churn",
+      "kind": "node",
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "n_test": 74575,
+      "n_bootstrap": 500,
+      "glove_metric": 0.7099843936003118,
+      "zero_metric": 0.7068156275067605,
+      "delta": 0.003168766093551323,
+      "ci_low": 0.002124463359012824,
+      "ci_high": 0.004266783666971302,
+      "p_value": 0.0,
+      "ci_excludes_zero": true
+    },
+    {
+      "dataset": "rel-hm",
+      "task": "item-sales",
+      "kind": "node",
+      "tune_metric": "mae",
+      "higher_is_better": false,
+      "n_test": 105542,
+      "n_bootstrap": 500,
+      "glove_metric": 0.05421482651826722,
+      "zero_metric": 0.057306731084973354,
+      "delta": 0.003091904566706133,
+      "ci_low": 0.0028126694991977724,
+      "ci_high": 0.0034069404829176345,
+      "p_value": 0.0,
+      "ci_excludes_zero": true
+    },
+    {
+      "dataset": "rel-hm",
+      "task": "user-item-purchase",
+      "kind": "link_idgnn",
+      "tune_metric": "link_prediction_map",
+      "higher_is_better": true,
+      "n_test": 67144,
+      "n_bootstrap": 500,
+      "glove_metric": 0.028069354223815103,
+      "zero_metric": 0.02607609142172831,
+      "delta": 0.001993262802086792,
+      "ci_low": 0.0015744728023384196,
+      "ci_high": 0.0023756647538651873,
+      "p_value": 0.0,
+      "ci_excludes_zero": true
+    }
+  ]
+}

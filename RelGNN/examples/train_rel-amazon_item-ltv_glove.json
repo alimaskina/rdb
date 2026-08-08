@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-07-01T18:48:12.202365",
+  "dataset": "rel-amazon",
+  "task": "item-ltv",
+  "text_embedder": "glove",
+  "tune_metric": "mae",
+  "higher_is_better": false,
+  "epochs": 10,
+  "max_steps_per_epoch": 500,
+  "lr": 0.005,
+  "seed": 42,
+  "val_metric": 50.03222213932171,
+  "test_metric": 54.979583747042824,
+  "checkpoint": "checkpoints_train/rel-amazon_item-ltv_glove.pth"
+}

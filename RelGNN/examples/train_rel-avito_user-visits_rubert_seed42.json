@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-08-08T11:15:44.401014",
+  "dataset": "rel-avito",
+  "task": "user-visits",
+  "text_embedder": "rubert",
+  "extra_features": [],
+  "tune_metric": "roc_auc",
+  "higher_is_better": true,
+  "epochs": 10,
+  "max_steps_per_epoch": 2000,
+  "lr": 0.005,
+  "weight_decay": 0.0,
+  "grad_clip": 0.0,
+  "scheduler": "none",
+  "patience": 0,
+  "seed": 42,
+  "model_config": {
+    "num_model_layers": 2,
+    "channels": 128,
+    "aggr": "sum",
+    "num_heads": 8
+  },
+  "loader_config": {
+    "batch_size": 512,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "bidirectional"
+  },
+  "clamp_min": null,
+  "clamp_max": null,
+  "val_metric": 0.6769597402484371,
+  "test_metric": 0.6513634657809271,
+  "checkpoint": "checkpoints_train/rel-avito_user-visits_rubert.pth",
+  "latest_checkpoint": "checkpoints_train/rel-avito_user-visits_rubert_latest.pt",
+  "resumed_from": null
+}

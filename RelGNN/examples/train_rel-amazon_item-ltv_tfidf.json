@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-07-01T18:07:44.600587",
+  "dataset": "rel-amazon",
+  "task": "item-ltv",
+  "text_embedder": "tfidf",
+  "tune_metric": "mae",
+  "higher_is_better": false,
+  "epochs": 10,
+  "max_steps_per_epoch": 500,
+  "lr": 0.005,
+  "seed": 42,
+  "val_metric": 50.14831443232966,
+  "test_metric": 55.12978254089694,
+  "checkpoint": "checkpoints_train/rel-amazon_item-ltv_tfidf.pth"
+}

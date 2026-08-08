@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-08-08T13:57:24.110341",
+  "dataset": "rel-stack",
+  "task": "post-votes",
+  "text_embedder": "tfidf",
+  "extra_features": [],
+  "tune_metric": "mae",
+  "higher_is_better": false,
+  "epochs": 12,
+  "max_steps_per_epoch": 800,
+  "lr": 0.005,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "scheduler": "cosine",
+  "patience": 4,
+  "seed": 42,
+  "model_config": {
+    "num_model_layers": 2,
+    "channels": 64,
+    "aggr": "sum",
+    "num_heads": 8
+  },
+  "loader_config": {
+    "batch_size": 1024,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "directional"
+  },
+  "clamp_min": 0.0,
+  "clamp_max": 1.0,
+  "val_metric": 0.06169022379269729,
+  "test_metric": 0.0679042653026979,
+  "checkpoint": "checkpoints_train/rel-stack_post-votes_tfidf.pth",
+  "latest_checkpoint": "checkpoints_train/rel-stack_post-votes_tfidf_latest.pt",
+  "resumed_from": null
+}

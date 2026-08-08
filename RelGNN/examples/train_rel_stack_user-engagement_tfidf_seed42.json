@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-08-08T16:46:55.745755",
+  "dataset": "rel-stack",
+  "task": "user-engagement",
+  "text_embedder": "tfidf",
+  "extra_features": [],
+  "tune_metric": "roc_auc",
+  "higher_is_better": true,
+  "epochs": 12,
+  "max_steps_per_epoch": 800,
+  "lr": 0.005,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "scheduler": "cosine",
+  "patience": 4,
+  "seed": 42,
+  "model_config": {
+    "num_model_layers": 4,
+    "channels": 128,
+    "aggr": "sum",
+    "num_heads": 8
+  },
+  "loader_config": {
+    "batch_size": 1024,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "directional"
+  },
+  "clamp_min": null,
+  "clamp_max": null,
+  "val_metric": 0.8890587899980181,
+  "test_metric": 0.8893259947270776,
+  "checkpoint": "checkpoints_train/rel-stack_user-engagement_tfidf.pth",
+  "latest_checkpoint": "checkpoints_train/rel-stack_user-engagement_tfidf_latest.pt",
+  "resumed_from": null
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-07-01T21:20:59.106838",
+  "dataset": "rel-amazon",
+  "task": "item-ltv",
+  "text_embedder": "glove",
+  "tune_metric": "mae",
+  "higher_is_better": false,
+  "epochs": 10,
+  "max_steps_per_epoch": 2000,
+  "lr": 0.005,
+  "seed": 3,
+  "model_config": {
+    "num_model_layers": 2,
+    "channels": 128,
+    "aggr": "sum",
+    "num_heads": 8
+  },
+  "loader_config": {
+    "batch_size": 2048,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "directional"
+  },
+  "clamp_min": 3.61,
+  "clamp_max": 419.58000000000004,
+  "val_metric": 49.06218264614539,
+  "test_metric": 54.02810611919932,
+  "checkpoint": "checkpoints_train/rel-amazon_item-ltv_glove.pth"
+}

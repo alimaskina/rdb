@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-06-26T15:01:36.883523",
+  "text_embedder": "tfidf",
+  "results": [
+    {
+      "dataset": "rel-amazon",
+      "task": "user-churn",
+      "kind": "node",
+      "status": "ok",
+      "metric_line": "Test metric: 0.7070956489117964",
+      "error": null
+    },
+    {
+      "dataset": "rel-amazon",
+      "task": "item-churn",
+      "kind": "node",
+      "status": "ok",
+      "metric_line": "Test metric: 0.8156833304516253",
+      "error": null
+    },
+    {
+      "dataset": "rel-amazon",
+      "task": "user-ltv",
+      "kind": "node",
+      "status": "ok",
+      "metric_line": "Test metric: 14.293329660958092",
+      "error": null
+    },
+    {
+      "dataset": "rel-amazon",
+      "task": "item-ltv",
+      "kind": "node",
+      "status": "ok",
+      "metric_line": "Test metric: 54.09826206622325",
+      "error": null
+    },
+    {
+      "dataset": "rel-amazon",
+      "task": "user-item-purchase",
+      "kind": "link_2tower",
+      "status": "ok",
+      "metric_line": "Test metric: 0.005384440643683803",
+      "error": null
+    },
+    {
+      "dataset": "rel-amazon",
+      "task": "user-item-rate",
+      "kind": "link_2tower",
+      "status": "ok",
+      "metric_line": "Test metric: 0.005553820766824113",
+      "error": null
+    },
+    {
+      "dataset": "rel-amazon",
+      "task": "user-item-review",
+      "kind": "link_2tower",
+      "status": "ok",
+      "metric_line": "Test metric: 0.004049091881353681",
+      "error": null
+    }
+  ]
+}

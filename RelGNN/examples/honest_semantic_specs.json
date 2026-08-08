@@ -1,0 +1,83 @@
+{
+  "rel-amazon/user-churn": {
+    "dataset": "rel-amazon",
+    "task": "user-churn",
+    "source_table": "review",
+    "text_cols": [
+      "review_text",
+      "summary"
+    ],
+    "entity_table": "customer",
+    "group_col": "customer_id",
+    "concepts": [
+      [
+        "series_hook",
+        "next book|can'?t wait|rest of the series|sequel"
+      ],
+      [
+        "disengagement",
+        "disappoint|waste|return|refund|terrible|won'?t buy again"
+      ],
+      [
+        "loyalty_signal",
+        "love this author|every book by|always buy|fan of"
+      ],
+      [
+        "short_complaint",
+        "too short|not worth|boring|couldn'?t finish|gave up"
+      ],
+      [
+        "disc_business",
+        "business"
+      ],
+      [
+        "deep_reader",
+        "re-?read|reread|thought.?provoking|stayed with me"
+      ]
+    ],
+    "description": "[honest val-gated] Customer stops reviewing \u2192 past negative/one-off language, less loyalty. (6 concepts)",
+    "join_via": null
+  },
+  "rel-hm/item-sales": {
+    "dataset": "rel-hm",
+    "task": "item-sales",
+    "source_table": "article",
+    "text_cols": [
+      "prod_name",
+      "detail_desc",
+      "product_type_name",
+      "product_group_name",
+      "department_name"
+    ],
+    "entity_table": "article",
+    "group_col": "article_id",
+    "concepts": [
+      [
+        "disc_high_waist",
+        "high\\ waist"
+      ],
+      [
+        "kids_line",
+        "kids|child|baby|junior"
+      ],
+      [
+        "disc_body_trouser",
+        "body\\ trouser"
+      ],
+      [
+        "disc_padded_cups",
+        "padded\\ cups"
+      ],
+      [
+        "high_waist",
+        "high waist|high-waist|waist"
+      ],
+      [
+        "disc_fitted",
+        "fitted"
+      ]
+    ],
+    "description": "[honest val-gated] Article sales \u2192 occasion/segment from catalog text. (6 concepts)",
+    "join_via": null
+  }
+}

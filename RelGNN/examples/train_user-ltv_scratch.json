@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-07-01T22:00:30.204317",
+  "dataset": "rel-amazon",
+  "task": "user-ltv",
+  "text_embedder": "glove",
+  "tune_metric": "mae",
+  "higher_is_better": false,
+  "epochs": 10,
+  "max_steps_per_epoch": 2000,
+  "lr": 0.005,
+  "seed": 42,
+  "model_config": {
+    "num_model_layers": 2,
+    "channels": 32,
+    "aggr": "sum",
+    "num_heads": 64
+  },
+  "loader_config": {
+    "batch_size": 2048,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "bidirectional"
+  },
+  "clamp_min": 0.0,
+  "clamp_max": 140.27999999999997,
+  "val_metric": 12.187247218645597,
+  "test_metric": 14.364723378242227,
+  "checkpoint": "checkpoints_train/rel-amazon_user-ltv_glove.pth"
+}

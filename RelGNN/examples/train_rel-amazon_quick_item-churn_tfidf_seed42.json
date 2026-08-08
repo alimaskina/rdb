@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-07-23T20:29:07.468479",
+  "dataset": "rel-amazon",
+  "task": "item-churn",
+  "text_embedder": "tfidf",
+  "extra_features": [],
+  "tune_metric": "roc_auc",
+  "higher_is_better": true,
+  "epochs": 12,
+  "max_steps_per_epoch": 800,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "scheduler": "cosine",
+  "patience": 4,
+  "seed": 42,
+  "model_config": {
+    "num_model_layers": 4,
+    "channels": 256,
+    "aggr": "sum",
+    "num_heads": 16
+  },
+  "loader_config": {
+    "batch_size": 2048,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "directional"
+  },
+  "clamp_min": null,
+  "clamp_max": null,
+  "val_metric": 0.5,
+  "test_metric": 0.5,
+  "checkpoint": "checkpoints_train/rel-amazon_item-churn_tfidf.pth",
+  "latest_checkpoint": "checkpoints_train/rel-amazon_item-churn_tfidf_latest.pt",
+  "resumed_from": null
+}

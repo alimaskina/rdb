@@ -1,0 +1,34 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+env/
+.pixi/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs and runtime artifacts
+*.log
+.watch_*.pid
+**/.watch_*.pid
+
+# Large training artifacts (re-download / re-train on new server)
+**/checkpoints/
+**/checkpoints_train/
+**/checkpoints_train_cos40/
+**/text_ablation_preds/
+**/results/
+**/cache/
+**/.cache/
+**/data/
+
+# Misc
+~/

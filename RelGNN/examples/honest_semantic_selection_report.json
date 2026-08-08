@@ -1,0 +1,114 @@
+[
+  {
+    "dataset": "rel-hm",
+    "task": "item-sales",
+    "protocol": {
+      "train_rows": 12000,
+      "val_rows": 8000,
+      "test_used_for_selection": false,
+      "temporal_text": false,
+      "seed": 42,
+      "min_train_abs_r": 0.012,
+      "min_val_abs_r": 0.008
+    },
+    "candidates_tested": 19,
+    "selected": [
+      {
+        "name": "disc_high_waist",
+        "pattern": "high\\ waist",
+        "train_r": 0.09205054400114329,
+        "val_r": 0.08557457926573209,
+        "train_hit": 0.03125,
+        "val_hit": 0.026,
+        "score": 0.08946015810697881
+      },
+      {
+        "name": "kids_line",
+        "pattern": "kids|child|baby|junior",
+        "train_r": -0.07641016185470814,
+        "val_r": -0.06779880960654383,
+        "train_hit": 0.20583333333333334,
+        "val_hit": 0.2215,
+        "score": 0.07296562095544241
+      },
+      {
+        "name": "disc_body_trouser",
+        "pattern": "body\\ trouser",
+        "train_r": 0.042358402350330254,
+        "val_r": 0.06118159094487193,
+        "train_hit": 0.03966666666666667,
+        "val_hit": 0.03575,
+        "score": 0.04988767778814693
+      },
+      {
+        "name": "disc_padded_cups",
+        "pattern": "padded\\ cups",
+        "train_r": 0.046830959935838384,
+        "val_r": 0.009105197065168335,
+        "train_hit": 0.018583333333333334,
+        "val_hit": 0.016625,
+        "score": 0.03174065478757036
+      },
+      {
+        "name": "high_waist",
+        "pattern": "high waist|high-waist|waist",
+        "train_r": 0.03364783895126448,
+        "val_r": 0.028368005523516548,
+        "train_hit": 0.332,
+        "val_hit": 0.326625,
+        "score": 0.03153590558016531
+      },
+      {
+        "name": "disc_fitted",
+        "pattern": "fitted",
+        "train_r": 0.031328847939422935,
+        "val_r": 0.018411575627996616,
+        "train_hit": 0.043333333333333335,
+        "val_hit": 0.046375,
+        "score": 0.026161939014852406
+      }
+    ],
+    "spec": {
+      "dataset": "rel-hm",
+      "task": "item-sales",
+      "source_table": "article",
+      "text_cols": [
+        "prod_name",
+        "detail_desc",
+        "product_type_name",
+        "product_group_name",
+        "department_name"
+      ],
+      "entity_table": "article",
+      "group_col": "article_id",
+      "concepts": [
+        [
+          "disc_high_waist",
+          "high\\ waist"
+        ],
+        [
+          "kids_line",
+          "kids|child|baby|junior"
+        ],
+        [
+          "disc_body_trouser",
+          "body\\ trouser"
+        ],
+        [
+          "disc_padded_cups",
+          "padded\\ cups"
+        ],
+        [
+          "high_waist",
+          "high waist|high-waist|waist"
+        ],
+        [
+          "disc_fitted",
+          "fitted"
+        ]
+      ],
+      "description": "[honest val-gated] Article sales \u2192 occasion/segment from catalog text. (6 concepts)",
+      "join_via": null
+    }
+  }
+]

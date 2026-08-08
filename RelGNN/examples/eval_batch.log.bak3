@@ -1,0 +1,159 @@
+
+=== rel-amazon / user-churn (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-amazon / item-churn (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-amazon / user-ltv (node) ===
+FAILED: Downloading file 'rel-amazon/tasks/user-ltv.zip' from 'https://relbench.stanford.edu/download/rel-amazon/tasks/user-ltv.zip' to '/home/alimaskina/.cache/relbench'.
+
+  0%|                                              | 0.00/25.5M [00:00<?, ?B/s]
+  0%|                                   | 1.02k/25.5M [00:00<1:15:42, 5.61kB/s]
+  0%|                                      | 33.8k/25.5M [00:00<03:54, 108kB/s]
+  0%|▏                                     | 99.3k/25.5M [00:00<01:54, 222kB/s]
+  1%|▎         
+
+=== rel-amazon / item-ltv (node) ===
+FAILED: Downloading file 'rel-amazon/tasks/item-ltv.zip' from 'https://relbench.stanford.edu/download/rel-amazon/tasks/item-ltv.zip' to '/home/alimaskina/.cache/relbench'.
+
+  0%|                                              | 0.00/18.3M [00:00<?, ?B/s]
+  0%|                                     | 1.02k/18.3M [00:00<53:25, 5.72kB/s]
+  0%|                                     | 17.4k/18.3M [00:00<05:35, 54.7kB/s]
+  0%|                                      | 50.2k/18.3M [00:00<02:44, 111kB/s]
+  1%|▎         
+
+=== rel-amazon / user-item-purchase (link_2tower) ===
+FAILED: M/75.5M [00:02<00:05, 10.8MB/s]
+ 18%|██████▋                              | 13.7M/75.5M [00:02<00:04, 12.7MB/s]
+ 22%|████████▎                            | 16.8M/75.5M [00:02<00:04, 14.0MB/s]
+ 26%|█████████▋                           | 19.7M/75.5M [00:02<00:03, 14.7MB/s]
+ 30%|███████████                          | 22.5M/75.5M [00:02<00:03, 14.6MB/s]
+ 34%|████████████▌                        | 25.6M/75.5M [00:02<00:03, 15.3MB/s]
+ 38%|██████████████                       | 28.7M/75.5M [00:03<00:02
+
+=== rel-amazon / user-item-rate (link_2tower) ===
+FAILED: 02k/49.0M [00:00<2:28:52, 5.48kB/s]
+  0%|                                      | 33.8k/49.0M [00:00<07:45, 105kB/s]
+  0%|                                      | 99.3k/49.0M [00:00<03:41, 220kB/s]
+  0%|▏                                      | 214k/49.0M [00:00<02:09, 376kB/s]
+  1%|▎                                      | 443k/49.0M [00:00<01:11, 682kB/s]
+  2%|▋                                     | 886k/49.0M [00:01<00:38, 1.25MB/s]
+  4%|█▎                                   | 1.79M/49.0M [00:01<0
+
+=== rel-amazon / user-item-review (link_2tower) ===
+FAILED: Downloading file 'rel-amazon/tasks/user-item-review.zip' from 'https://relbench.stanford.edu/download/rel-amazon/tasks/user-item-review.zip' to '/home/alimaskina/.cache/relbench'.
+
+  0%|                                              | 0.00/33.2M [00:00<?, ?B/s]
+  0%|                                     | 17.4k/33.2M [00:00<05:47, 95.3kB/s]
+  0%|                                      | 50.2k/33.2M [00:00<03:49, 144kB/s]
+  0%|▏                                      | 132k/33.2M [00:00<01:56, 284kB/s]
+
+=== rel-stack / user-engagement (node) ===
+FAILED: _AcceptedAnswerId___posts>.lin_value.weight", "gnn.convs.1.convs.<dim-dim___posts___rev_f2p_AcceptedAnswerId___posts>.lin_value.bias", "gnn.convs.1.convs.<dim-dim___posts___rev_f2p_AcceptedAnswerId___posts>.lin_skip.weight", "gnn.convs.1.convs.<dim-dim___posts___rev_f2p_AcceptedAnswerId___posts>.lin_skip.bias", "gnn.convs.1.convs.<dim-dim___posts___rev_f2p_AcceptedAnswerId___posts>.final_proj.weight", "gnn.convs.1.convs.<dim-dim___posts___rev_f2p_AcceptedAnswerId___posts>.final_proj.bias", "gnn.
+
+=== rel-stack / user-badge (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-stack / post-votes (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-stack / user-post-comment (link_idgnn) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_link_idgnn.py", line 73, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/a
+
+=== rel-stack / post-post-related (link_idgnn) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_link_idgnn.py", line 73, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/a
+
+=== rel-trial / study-outcome (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-trial / study-adverse (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-trial / site-success (node) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_node.py", line 70, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/alimask
+
+=== rel-trial / condition-sponsor-run (link_idgnn) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_link_idgnn.py", line 73, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/a
+
+=== rel-trial / site-sponsor-run (link_idgnn) ===
+FAILED: Traceback (most recent call last):
+  File "/home/alimaskina/rdb/RelGNN/examples/relgnn_task_link_idgnn.py", line 73, in <module>
+    data, col_stats_dict = make_pkey_fkey_graph(
+  File "/home/alimaskina/rdb/RelGNN/relbench/modeling/graph.py", line 71, in make_pkey_fkey_graph
+    dataset = Dataset(
+  File "/home/alimaskina/rdb/.venv-relgnn/lib/python3.10/site-packages/torch_frame/data/dataset.py", line 583, in materialize
+    self._tensor_frame, self._col_stats = torch_frame.load(
+  File "/home/a
+
+Wrote /home/alimaskina/rdb/RelGNN/examples/eval_results.json

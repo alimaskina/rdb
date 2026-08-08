@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-08-08T13:28:16.587615",
+  "dataset": "rel-hm",
+  "task": "item-sales",
+  "text_embedder": "tfidf",
+  "extra_features": [],
+  "tune_metric": "mae",
+  "higher_is_better": false,
+  "epochs": 12,
+  "max_steps_per_epoch": 800,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "grad_clip": 0.0,
+  "scheduler": "cosine",
+  "patience": 4,
+  "seed": 42,
+  "model_config": {
+    "num_model_layers": 4,
+    "channels": 128,
+    "aggr": "sum",
+    "num_heads": 16
+  },
+  "loader_config": {
+    "batch_size": 2048,
+    "num_neighbors": 128,
+    "num_layers": 2,
+    "subgraph_type": "directional"
+  },
+  "clamp_min": 0.0,
+  "clamp_max": 0.9199830508474561,
+  "val_metric": 0.06749071184095923,
+  "test_metric": 0.05843724289147148,
+  "checkpoint": "checkpoints_train/rel-hm_item-sales_tfidf.pth",
+  "latest_checkpoint": "checkpoints_train/rel-hm_item-sales_tfidf_latest.pt",
+  "resumed_from": null
+}

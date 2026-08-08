@@ -1,0 +1,310 @@
+{
+  "seed": "42",
+  "embedder_ru": "cointegrated/rubert-tiny2",
+  "runs": [
+    {
+      "timestamp": "2026-08-08T09:58:03.338035",
+      "dataset": "rel-avito",
+      "task": "ad-ctr",
+      "text_embedder": "glove",
+      "extra_features": [],
+      "tune_metric": "mae",
+      "higher_is_better": false,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.005,
+      "weight_decay": 0.0,
+      "grad_clip": 0.0,
+      "scheduler": "none",
+      "patience": 0,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 2,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 4
+      },
+      "loader_config": {
+        "batch_size": 128,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "bidirectional"
+      },
+      "clamp_min": 0.0019414482668312848,
+      "clamp_max": 0.3333333333333333,
+      "val_metric": 0.040101144765698864,
+      "test_metric": 0.04349394994641329,
+      "checkpoint": "checkpoints_train/rel-avito_ad-ctr_glove.pth",
+      "latest_checkpoint": "checkpoints_train/rel-avito_ad-ctr_glove_latest.pt",
+      "resumed_from": null
+    },
+    {
+      "timestamp": "2026-08-08T10:57:49.975878",
+      "dataset": "rel-avito",
+      "task": "ad-ctr",
+      "text_embedder": "rubert",
+      "extra_features": [],
+      "tune_metric": "mae",
+      "higher_is_better": false,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.005,
+      "weight_decay": 0.0,
+      "grad_clip": 0.0,
+      "scheduler": "none",
+      "patience": 0,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 2,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 4
+      },
+      "loader_config": {
+        "batch_size": 128,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "bidirectional"
+      },
+      "clamp_min": 0.0019414482668312848,
+      "clamp_max": 0.3333333333333333,
+      "val_metric": 0.0398831438593629,
+      "test_metric": 0.043223366172371956,
+      "checkpoint": "checkpoints_train/rel-avito_ad-ctr_rubert.pth",
+      "latest_checkpoint": "checkpoints_train/rel-avito_ad-ctr_rubert_latest.pt",
+      "resumed_from": null
+    },
+    {
+      "timestamp": "2026-08-08T10:38:30.061012",
+      "dataset": "rel-avito",
+      "task": "user-ad-visit",
+      "text_embedder": "glove",
+      "tune_metric": "link_prediction_map",
+      "higher_is_better": true,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.001,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 8,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 16
+      },
+      "loader_config": {
+        "batch_size": 256,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "bidirectional"
+      },
+      "val_metric": 0.03493041374729263,
+      "test_metric": 0.023675729803198098,
+      "checkpoint": "checkpoints_train/rel-avito_user-ad-visit_glove.pth"
+    },
+    {
+      "timestamp": "2026-08-08T12:03:09.591638",
+      "dataset": "rel-avito",
+      "task": "user-ad-visit",
+      "text_embedder": "rubert",
+      "tune_metric": "link_prediction_map",
+      "higher_is_better": true,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.001,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 8,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 16
+      },
+      "loader_config": {
+        "batch_size": 256,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "bidirectional"
+      },
+      "val_metric": 0.04138049406584134,
+      "test_metric": 0.026849860188284405,
+      "checkpoint": "checkpoints_train/rel-avito_user-ad-visit_rubert.pth"
+    },
+    {
+      "timestamp": "2026-08-08T10:04:25.915202",
+      "dataset": "rel-avito",
+      "task": "user-clicks",
+      "text_embedder": "glove",
+      "extra_features": [],
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.005,
+      "weight_decay": 0.0,
+      "grad_clip": 0.0,
+      "scheduler": "none",
+      "patience": 0,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 1,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 4
+      },
+      "loader_config": {
+        "batch_size": 256,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "directional"
+      },
+      "clamp_min": null,
+      "clamp_max": null,
+      "val_metric": 0.6416782529713372,
+      "test_metric": 0.6710237424448319,
+      "checkpoint": "checkpoints_train/rel-avito_user-clicks_glove.pth",
+      "latest_checkpoint": "checkpoints_train/rel-avito_user-clicks_glove_latest.pt",
+      "resumed_from": null
+    },
+    {
+      "timestamp": "2026-08-08T11:18:05.869349",
+      "dataset": "rel-avito",
+      "task": "user-clicks",
+      "text_embedder": "rubert",
+      "extra_features": [],
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.005,
+      "weight_decay": 0.0,
+      "grad_clip": 0.0,
+      "scheduler": "none",
+      "patience": 0,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 1,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 4
+      },
+      "loader_config": {
+        "batch_size": 256,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "directional"
+      },
+      "clamp_min": null,
+      "clamp_max": null,
+      "val_metric": 0.6397274520221905,
+      "test_metric": 0.6584417565737399,
+      "checkpoint": "checkpoints_train/rel-avito_user-clicks_rubert.pth",
+      "latest_checkpoint": "checkpoints_train/rel-avito_user-clicks_rubert_latest.pt",
+      "resumed_from": null
+    },
+    {
+      "timestamp": "2026-08-08T10:05:37.229207",
+      "dataset": "rel-avito",
+      "task": "user-visits",
+      "text_embedder": "glove",
+      "extra_features": [],
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.005,
+      "weight_decay": 0.0,
+      "grad_clip": 0.0,
+      "scheduler": "none",
+      "patience": 0,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 2,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 8
+      },
+      "loader_config": {
+        "batch_size": 512,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "bidirectional"
+      },
+      "clamp_min": null,
+      "clamp_max": null,
+      "val_metric": 0.6793322833731654,
+      "test_metric": 0.6496518408932287,
+      "checkpoint": "checkpoints_train/rel-avito_user-visits_glove.pth",
+      "latest_checkpoint": "checkpoints_train/rel-avito_user-visits_glove_latest.pt",
+      "resumed_from": null
+    },
+    {
+      "timestamp": "2026-08-08T11:15:44.401014",
+      "dataset": "rel-avito",
+      "task": "user-visits",
+      "text_embedder": "rubert",
+      "extra_features": [],
+      "tune_metric": "roc_auc",
+      "higher_is_better": true,
+      "epochs": 10,
+      "max_steps_per_epoch": 2000,
+      "lr": 0.005,
+      "weight_decay": 0.0,
+      "grad_clip": 0.0,
+      "scheduler": "none",
+      "patience": 0,
+      "seed": 42,
+      "model_config": {
+        "num_model_layers": 2,
+        "channels": 128,
+        "aggr": "sum",
+        "num_heads": 8
+      },
+      "loader_config": {
+        "batch_size": 512,
+        "num_neighbors": 128,
+        "num_layers": 2,
+        "subgraph_type": "bidirectional"
+      },
+      "clamp_min": null,
+      "clamp_max": null,
+      "val_metric": 0.6769597402484371,
+      "test_metric": 0.6513634657809271,
+      "checkpoint": "checkpoints_train/rel-avito_user-visits_rubert.pth",
+      "latest_checkpoint": "checkpoints_train/rel-avito_user-visits_rubert_latest.pt",
+      "resumed_from": null
+    }
+  ],
+  "summary": [
+    {
+      "task": "ad-ctr",
+      "metric": "mae",
+      "glove_test": 0.04349394994641329,
+      "rubert_test": 0.043223366172371956,
+      "delta_rubert_minus_glove": -0.0002705837740413358,
+      "winner": "rubert"
+    },
+    {
+      "task": "user-ad-visit",
+      "metric": "link_prediction_map",
+      "glove_test": 0.023675729803198098,
+      "rubert_test": 0.026849860188284405,
+      "delta_rubert_minus_glove": 0.0031741303850863073,
+      "winner": "rubert"
+    },
+    {
+      "task": "user-clicks",
+      "metric": "roc_auc",
+      "glove_test": 0.6710237424448319,
+      "rubert_test": 0.6584417565737399,
+      "delta_rubert_minus_glove": -0.012581985871091939,
+      "winner": "glove"
+    },
+    {
+      "task": "user-visits",
+      "metric": "roc_auc",
+      "glove_test": 0.6496518408932287,
+      "rubert_test": 0.6513634657809271,
+      "delta_rubert_minus_glove": 0.001711624887698382,
+      "winner": "rubert"
+    }
+  ]
+}
